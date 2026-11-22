@@ -1,0 +1,8 @@
+{
+  "name": "fydp-tables-docx",
+  "private": true,
+  "description": "Puts outputs/tables.json and the figures into one Word file",
+  "dependencies": {
+    "docx": "9.8.1"
+  }
+}

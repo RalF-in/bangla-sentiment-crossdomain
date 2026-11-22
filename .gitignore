@@ -1,0 +1,33 @@
+# Dataset: not public yet (see data/README.md)
+data/*.csv
+data/*.xlsx
+
+# Model weights and checkpoints (large; GitHub blocks files over 100 MB)
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+work/
+
+# Secrets: never commit
+.env
+kaggle.json
+*.token
+
+# Generated files (rebuild with the analysis scripts)
+outputs/tables.json
+outputs/*.docx
+*.zip
+
+# Python, Jupyter, Node.js
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+node_modules/
+
+# Editors and operating systems
+.DS_Store
+.vscode/
+.idea/

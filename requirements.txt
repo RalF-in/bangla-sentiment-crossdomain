@@ -1,0 +1,10 @@
+# Analysis scripts (analysis/*.py): the versions they were tested with
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+matplotlib==3.11.2
+
+# The experiments (notebooks/) ran on Kaggle's preinstalled environment:
+#   Python 3.13.16, torch 2.11.0+cu130, transformers 5.20.2, scikit-learn 1.6.1
+#   The notebook installs the BanglaBERT normalizer itself:
+#   pip install git+https://github.com/csebuetnlp/normalizer

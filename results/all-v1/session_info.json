@@ -1,0 +1,29 @@
+{
+ "env": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "sklearn": "1.6.1",
+  "gpu": "Tesla T4",
+  "cuda": "13.0"
+ },
+ "data_fingerprint": "51198b5c9318807a81aec9a65e81de23",
+ "hp": {
+  "max_len": 128,
+  "batch_size": 16,
+  "lr": 2e-05,
+  "epochs": 8,
+  "warmup_ratio": 0.1,
+  "weight_decay": 0.01,
+  "class_weights": true,
+  "fp16": true
+ },
+ "models": {
+  "banglabert": "csebuetnlp/banglabert",
+  "mbert": "google-bert/bert-base-multilingual-cased",
+  "xlmr": "FacebookAI/xlm-roberta-base",
+  "mdistilbert": "distilbert/distilbert-base-multilingual-cased"
+ },
+ "run_plan": "all",
+ "saved": "2026-11-22T03:06:32.225633+00:00"
+}

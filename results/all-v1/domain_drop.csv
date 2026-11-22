@@ -1,0 +1,31 @@
+model,train,test,drop_abs,drop_rel
+banglabert,News,Review,-0.0301 ± 0.0132,-4.1865 ± 1.8516
+banglabert,News,Social,0.0184 ± 0.0185,2.5664 ± 2.6049
+banglabert,Review,News,0.1255 ± 0.0288,15.3472 ± 3.6151
+banglabert,Review,Social,0.1060 ± 0.0236,12.9407 ± 2.7912
+banglabert,Social,News,0.0399 ± 0.0332,5.3154 ± 4.3536
+banglabert,Social,Review,-0.0083 ± 0.0385,-1.1488 ± 5.2227
+mbert,News,Review,-0.0127 ± 0.0334,-2.3957 ± 6.2195
+mbert,News,Social,0.0483 ± 0.0599,8.7606 ± 10.9614
+mbert,Review,News,0.2313 ± 0.0454,32.2422 ± 5.5607
+mbert,Review,Social,0.2000 ± 0.0603,27.8199 ± 7.6253
+mbert,Social,News,0.1034 ± 0.0333,17.4562 ± 5.6014
+mbert,Social,Review,-0.0608 ± 0.0248,-10.2692 ± 4.2110
+mdistilbert,News,Review,-0.0701 ± 0.0277,-14.5877 ± 6.2750
+mdistilbert,News,Social,0.0080 ± 0.0201,1.5869 ± 4.2261
+mdistilbert,Review,News,0.2415 ± 0.0081,34.3059 ± 1.3414
+mdistilbert,Review,Social,0.2357 ± 0.0222,33.4722 ± 3.0398
+mdistilbert,Social,News,0.0794 ± 0.0407,14.3998 ± 6.9360
+mdistilbert,Social,Review,0.0009 ± 0.0345,0.0883 ± 6.4212
+tfidf_lr,News,Review,0.0339,6.1805
+tfidf_lr,News,Social,0.1059,19.3321
+tfidf_lr,Review,News,0.2118,29.4061
+tfidf_lr,Review,Social,0.2312,32.0998
+tfidf_lr,Social,News,0.0079,1.4007
+tfidf_lr,Social,Review,-0.0446,-7.8543
+xlmr,News,Review,-0.0086 ± 0.0135,-1.3035 ± 2.0237
+xlmr,News,Social,0.0430 ± 0.0357,6.3808 ± 5.2742
+xlmr,Review,News,0.1556 ± 0.0213,20.2113 ± 2.3765
+xlmr,Review,Social,0.1759 ± 0.0022,22.8925 ± 0.6939
+xlmr,Social,News,0.0209 ± 0.0468,3.1280 ± 7.0943
+xlmr,Social,Review,-0.0481 ± 0.0326,-7.3682 ± 5.0052
