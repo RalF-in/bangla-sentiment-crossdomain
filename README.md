@@ -104,4 +104,4 @@ A paper is in preparation. Until then, cite the FYDP report:
 
 ## License
 
-No license has been chosen yet. One will be added before the repository is made public. Until then, all rights are reserved.
+The code and result files in this repository are released under the [MIT License](LICENSE). The license does not cover the dataset, which is not part of this repository.
